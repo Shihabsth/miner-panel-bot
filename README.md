@@ -1,1 +1,1 @@
-# miner-panel-bot
+# sth-panel-bot
